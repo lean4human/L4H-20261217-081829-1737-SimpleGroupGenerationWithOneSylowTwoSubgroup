@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-081829-1737-SimpleGroupGenerationWithOneSylowTwoSubgroup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "45cf00feb415e1db2212fb7fab2a1d518eaf9ac3ede82e5a928e5a1c841e7a53",
+      "source": {
+        "revision": "64083461843ab27f5bcd7edd453c98e649925401",
+        "path": "README.md",
+        "sha256": "1dc93832c9e7d7cd248a6df7cc6143b8d9fd9a9adedeb0494ad9553f83ca2225",
+        "authors": [
+          "Timothy C. Burness",
+          "Robert M. Guralnick"
+        ],
+        "locator": "Formal Conjectures, Kourovka 21.25, nonabelian case with the prime two at lines 43 to 44",
+        "prior_credit": "The Formal Conjectures authors cite Corollary 2 of Burness and Guralnick. It combines their Lie type result with work of Breuer and Guralnick on alternating and sporadic groups."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite nonabelian simple group and let $p,q$ be primes dividing $|G|$. If $p=2$ or $q=2$, there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$.",
+          "title": "Generating a finite nonabelian simple group by a Sylow two-subgroup and another Sylow subgroup",
+          "value": "This gives a uniform choice of one prime across all finite nonabelian simple groups, while the other can be any prime divisor of the group order."
+        },
+        "zh": {
+          "statement": "设 $G$ 为非阿贝尔有限单群，$p,q$ 为整除 $|G|$ 的素数。若 $p=2$ 或 $q=2$，则存在西洛 $p$ 子群 $P$ 和西洛 $q$ 子群 $Q$，使得 $\\langle P,Q\\rangle=G$。",
+          "title": "用一个西洛二子群和另一个指定素数的西洛子群生成非阿贝尔有限单群",
+          "value": "对每个非阿贝尔有限单群，一个素数都可以统一取二，另一个素数可以取群阶的任意素因子。"
+        }
+      }
+    }
+  }
 }
