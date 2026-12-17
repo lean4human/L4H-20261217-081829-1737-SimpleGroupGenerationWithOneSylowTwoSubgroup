@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "两个素数均为二时推论仍适用，并未要求剩余素数为奇数。",
+      "clause": "nonabelian",
+      "conclusion": "一对相应的西洛子群的上确界等于整个群，换序保持该结论。两个元素不交换这一存在条件准确排除了素数阶循环群。",
+      "definitions": "两个元素不交换这一存在条件准确排除了素数阶循环群。",
+      "dependencies": "原论文第一页推论二将二放在首位，Lean 验证了用上确界交换律处理第二位置。",
+      "hypotheses": "两个素数都整除群阶，至少一个为二，允许同时为二。",
+      "nonvacuity": "五次交错群为非阿贝尔单群，群阶六十，可以指定二和三。",
+      "quantifiers": "任取非交换有限单群，对每对含二的指定素数均要求给出子群。",
+      "scope_and_credit": "伯内斯与古拉尼克的结论只支持含二的特例，不能据此宣称一般问题已解。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两个素数均为二时推论仍适用，并未要求剩余素数为奇数。",
+      "clause": "two",
+      "conclusion": "一对相应的西洛子群的上确界等于整个群，换序保持该结论。使用包含性析取规定二可位于任一位置，未排除相等。",
+      "definitions": "使用包含性析取规定二可位于任一位置，未排除相等。",
+      "dependencies": "原论文第一页推论二将二放在首位，Lean 验证了用上确界交换律处理第二位置。",
+      "hypotheses": "两个素数都整除群阶，至少一个为二，允许同时为二。",
+      "nonvacuity": "五次交错群为非阿贝尔单群，群阶六十，可以指定二和三。",
+      "quantifiers": "任取非交换有限单群，对每对含二的指定素数均要求给出子群。",
+      "scope_and_credit": "伯内斯与古拉尼克的结论只支持含二的特例，不能据此宣称一般问题已解。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两个素数均为二时推论仍适用，并未要求剩余素数为奇数。",
+      "clause": "answer",
+      "conclusion": "一对相应的西洛子群的上确界等于整个群，换序保持该结论。两个存在见证的子群上确界为顶，等价于它们生成全群。",
+      "definitions": "两个存在见证的子群上确界为顶，等价于它们生成全群。",
+      "dependencies": "原论文第一页推论二将二放在首位，Lean 验证了用上确界交换律处理第二位置。",
+      "hypotheses": "两个素数都整除群阶，至少一个为二，允许同时为二。",
+      "nonvacuity": "五次交错群为非阿贝尔单群，群阶六十，可以指定二和三。",
+      "quantifiers": "任取非交换有限单群，对每对含二的指定素数均要求给出子群。",
+      "scope_and_credit": "伯内斯与古拉尼克的结论只支持含二的特例，不能据此宣称一般问题已解。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9b5aff730514f40a5925953137d34eb24760a9e48d0cf825110e2782ac12b3cc",
+  "repository": "lean4human/L4H-20261217-081829-1737-SimpleGroupGenerationWithOneSylowTwoSubgroup",
+  "reviewer_operation": "site-review-hI5cXLMl5POrz-TiR1M1V8cf-JPTXGsKD2fUsH16_Cc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "任取非交换有限单群，对每对含二的指定素数均要求给出子群。存在两个乘积次序不可交换的元素，准确刻画非阿贝尔性。两个素数都整除群阶，至少一个为二，允许同时为二。一对相应的西洛子群的上确界等于整个群，换序保持该结论。两个素数均为二时推论仍适用，并未要求剩余素数为奇数。五次交错群为非阿贝尔单群，群阶六十，可以指定二和三。原论文第一页推论二将二放在首位，Lean 验证了用上确界交换律处理第二位置。伯内斯与古拉尼克的结论只支持含二的特例，不能据此宣称一般问题已解。",
+  "source_digest": "1dc93832c9e7d7cd248a6df7cc6143b8d9fd9a9adedeb0494ad9553f83ca2225",
+  "target_id": "proposition"
+}
