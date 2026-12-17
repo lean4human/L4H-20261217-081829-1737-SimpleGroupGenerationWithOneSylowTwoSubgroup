@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "45cf00feb415e1db2212fb7fab2a1d518eaf9ac3ede82e5a928e5a1c841e7a53",
-      "source": {
-        "revision": "64083461843ab27f5bcd7edd453c98e649925401",
-        "path": "README.md",
-        "sha256": "1dc93832c9e7d7cd248a6df7cc6143b8d9fd9a9adedeb0494ad9553f83ca2225",
-        "authors": [
-          "Timothy C. Burness",
-          "Robert M. Guralnick"
-        ],
-        "locator": "Formal Conjectures, Kourovka 21.25, nonabelian case with the prime two at lines 43 to 44",
-        "prior_credit": "The Formal Conjectures authors cite Corollary 2 of Burness and Guralnick. It combines their Lie type result with work of Breuer and Guralnick on alternating and sporadic groups."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a finite nonabelian simple group and let $p,q$ be primes dividing $|G|$. If $p=2$ or $q=2$, there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$.",
@@ -36,7 +23,44 @@
           "title": "用一个西洛二子群和另一个指定素数的西洛子群生成非阿贝尔有限单群",
           "value": "对每个非阿贝尔有限单群，一个素数都可以统一取二，另一个素数可以取群阶的任意素因子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The inclusive disjunction admits two equal primes. The two witnesses may differ even if the primes agree. Abelian groups are excluded.",
+        "correspondence": {
+          "conclusion": "Let $G$ be a finite nonabelian simple group and let $p,q$ be primes dividing $|G|$. If $p=2$ or $q=2$, there exist a Sylow $p$-subgroup $P$ and a Sylow $q$-subgroup $Q$ with $\\langle P,Q\\rangle=G$.",
+          "correspondence": "An existential pair of noncommuting elements expresses noncommutativity. The disjunction permits either order. Under the inherited prime divisor hypotheses, Corollary 2 gives the witnesses when the first prime is two. If only the second is two, exchange the witnesses and use commutativity of the subgroup join. Conversely the ordered statement recovers the two-first case by substitution under the same hypotheses.",
+          "definitions": "The join in the subgroup lattice is the smallest subgroup containing both subgroups. The top subgroup is the whole group. Sylow records a maximal subgroup among the subgroups of prime power order for the specified prime.",
+          "hypotheses": "Both primes divide the group order. At least one is two, and both may be two. Nonabelian means that some two elements fail to commute. The subgroups are chosen existentially.",
+          "reviewer": "site-review-hI5cXLMl5POrz-TiR1M1V8cf-JPTXGsKD2fUsH16_Cc",
+          "scope": "The group, prime divisor and generation conditions are inherited from the question at lines 36 to 38 of this same source. Lines 43 and 44 report the positive answer for this special case.",
+          "source_statement": "The answer is \"yes\" for nonabelian $G$ when one of the two primes is $2$. This follows from [BG22]\ncombined with work of Breuer and Guralnick, as the abstract of [BG22] says."
+        },
+        "dependencies": "Mathlib finite groups, simple groups, prime divisibility, Sylow subgroups and the subgroup lattice.",
+        "domains": "Finite nonabelian simple groups and ordered pairs of prime divisors with at least one entry equal to two.",
+        "evidence": {
+          "audit_sha256": "17f2c4018ffc616a403d801cc847cd4882c644ddef46dc930c2bc9cc9477cd09",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9b5aff730514f40a5925953137d34eb24760a9e48d0cf825110e2782ac12b3cc"
+        },
+        "nonvacuity": "The alternating group on five letters is nonabelian and simple of order sixty. Two and three are allowable primes.",
+        "preparer": "site-publication-64083461843ab27f5bcd7edd453c98e649925401",
+        "reviewer": "site-review-hI5cXLMl5POrz-TiR1M1V8cf-JPTXGsKD2fUsH16_Cc",
+        "source_sha256": "1dc93832c9e7d7cd248a6df7cc6143b8d9fd9a9adedeb0494ad9553f83ca2225",
+        "target_digest": "45cf00feb415e1db2212fb7fab2a1d518eaf9ac3ede82e5a928e5a1c841e7a53"
+      },
+      "source": {
+        "authors": [
+          "Timothy C. Burness",
+          "Robert M. Guralnick"
+        ],
+        "locator": "Formal Conjectures, Kourovka 21.25, nonabelian case with the prime two at lines 43 to 44",
+        "path": "README.md",
+        "prior_credit": "The Formal Conjectures authors cite Corollary 2 of Burness and Guralnick. It combines their Lie type result with work of Breuer and Guralnick on alternating and sporadic groups.",
+        "revision": "64083461843ab27f5bcd7edd453c98e649925401",
+        "sha256": "1dc93832c9e7d7cd248a6df7cc6143b8d9fd9a9adedeb0494ad9553f83ca2225"
+      },
+      "state": "ready",
+      "target_digest": "45cf00feb415e1db2212fb7fab2a1d518eaf9ac3ede82e5a928e5a1c841e7a53"
     }
   }
 }
